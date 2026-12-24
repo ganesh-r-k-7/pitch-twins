@@ -75,7 +75,7 @@ Data provided by **StatsBomb**, under the [StatsBomb Public Data User Agreement]
 You need **Python 3.12** (tested with 3.12.16), an internet connection for the first download, and about 2.5 GB of free disk (data about 1.1 GB, the virtual environment about 1 GB). Package versions are pinned in [requirements.txt](requirements.txt).
 
 ```bash
-git clone <REPOSITORY URL: TO FILL> pitch-twins
+git clone https://github.com/ganesh-r-k-7/pitch-twins.git pitch-twins
 cd pitch-twins
 ```
 
