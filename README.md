@@ -11,8 +11,7 @@ Data: StatsBomb Open Data. Research and educational use only.</p>
 
 | | |
 |---|---|
-| Name | TO FILL |
-| Student ID | TO FILL |
+| Name | Ganesh |
 | Course | Visual AI, Visual Intelligence Studio mini project |
 | Project video (YouTube, about 3 minutes) | https://youtu.be/LWb71BwS6RM |
 
