@@ -15,7 +15,7 @@ Data: StatsBomb Open Data. Research and educational use only.</p>
 | Course | Visual AI, Visual Intelligence Studio mini project |
 | Project video (YouTube, about 3 minutes) | https://youtu.be/LWb71BwS6RM |
 
-**Report:** [report/report.pdf](report/report.pdf) (source: [report/report.typ](report/report.typ))
+**Report:** [report/report.pdf](report/report.pdf) 
 
 ## Screenshots
 
