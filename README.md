@@ -287,17 +287,3 @@ The tests use a small synthetic fixture.
 - One known error: one player in one match is about 1.9 minutes too high (see [DECISIONS.md](DECISIONS.md)).
 - All findings are descriptive, not causal.
 
-## AI disclosure
-
-| Tool | How it was used | What was checked or modified |
-|---|---|---|
-| Claude (claude.ai chat) | Helped write the project plan and prototype reference numbers, tested the project, helped with setup errors, and drafted the video script, submission notes and README updates | TO FILL |
-| Claude Code: an Opus 5.6 orchestrator with Sonnet 5.6 subagents | Wrote the code, ran the experiments, made the figures, and drafted this README, the report and the video script | TO FILL |
-
-Checks run by the AI itself, not by the student: automated tests on a synthetic fixture, a second calculation of playing minutes, and comparison with the prototype numbers.
-
-## Collaboration disclosure
-
-- **Collaborators:** TO FILL (names and disciplines)
-- **Nature of collaboration:** TO FILL
-- **My individual contribution:** TO FILL
