@@ -1,0 +1,67 @@
+statsbomb:
+  type: repository
+  title: "StatsBomb Open Data (repository and Public Data User Agreement)"
+  author: "StatsBomb (Hudl)"
+  url: "https://github.com/hudl/open-data"
+dalal:
+  type: article
+  title: "Histograms of oriented gradients for human detection"
+  author: ["Dalal, Navneet", "Triggs, Bill"]
+  date: 2005
+  page-range: 886-893
+  serial-number: {doi: "10.1109/CVPR.2005.177"}
+  parent: {type: proceedings, title: "IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"}
+tsne:
+  type: article
+  title: "Visualizing data using t-SNE"
+  author: ["van der Maaten, Laurens", "Hinton, Geoffrey"]
+  date: 2008
+  page-range: 2579-2605
+  url: "https://jmlr.org/papers/v9/vandermaaten08a.html"
+  parent: {type: periodical, title: "Journal of Machine Learning Research", volume: 9}
+umap:
+  type: article
+  title: "UMAP: Uniform manifold approximation and projection"
+  author: ["McInnes, Leland", "Healy, John", "Saul, Nathaniel", "Großberger, Lukas"]
+  date: 2018
+  serial-number: {doi: "10.21105/joss.00861"}
+  parent: {type: periodical, title: "Journal of Open Source Software", volume: 3}
+trust:
+  type: article
+  title: "Neighborhood preservation in nonlinear projection methods: an experimental study"
+  author: ["Venna, Jarkko", "Kaski, Samuel"]
+  date: 2001
+  page-range: 485-491
+  serial-number: {doi: "10.1007/3-540-44668-0_68"}
+  parent: {type: proceedings, title: "Artificial Neural Networks (ICANN 2001)"}
+assignment:
+  type: article
+  title: "On implementing 2D rectangular assignment algorithms"
+  author: "Crouse, David F."
+  date: 2016
+  page-range: 1679-1696
+  serial-number: {doi: "10.1109/TAES.2016.140952"}
+  parent: {type: periodical, title: "IEEE Transactions on Aerospace and Electronic Systems", volume: 52}
+scipy:
+  type: article
+  title: "SciPy 1.0: fundamental algorithms for scientific computing in Python"
+  author: ["Virtanen, Pauli", "Gommers, Ralf", "Oliphant, Travis E.", "others"]
+  date: 2020
+  page-range: 261-272
+  serial-number: {doi: "10.1038/s41592-019-0686-2"}
+  parent: {type: periodical, title: "Nature Methods", volume: 17}
+sklearn:
+  type: article
+  title: "Scikit-learn: machine learning in Python"
+  author: ["Pedregosa, Fabian", "Varoquaux, Gaël", "Gramfort, Alexandre", "others"]
+  date: 2011
+  page-range: 2825-2830
+  url: "https://jmlr.org/papers/v12/pedregosa11a.html"
+  parent: {type: periodical, title: "Journal of Machine Learning Research", volume: 12}
+skimage:
+  type: article
+  title: "scikit-image: image processing in Python"
+  author: ["van der Walt, Stéfan", "Schönberger, Johannes L.", "Nunez-Iglesias, Juan", "others"]
+  date: 2014
+  serial-number: {doi: "10.7717/peerj.453"}
+  parent: {type: periodical, title: "PeerJ", volume: 2}

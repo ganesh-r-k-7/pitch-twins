@@ -1,0 +1,21 @@
+# StatsBomb data and anything derived per player must not be redistributed
+data/*
+!data/README.md
+outputs/
+metadata.csv
+*.npy
+*.npz
+*.parquet
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+
+# Local tools and OS
+.streamlit/secrets.toml
+.gradio/
+.remember/
+.claude/
+.DS_Store

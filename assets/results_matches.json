@@ -1,0 +1,558 @@
+{
+  "settings": {
+    "n_touches": 50,
+    "min_matches": 10,
+    "draws": 10,
+    "sigma": 1.0
+  },
+  "players_ranked": 334,
+  "items_compared": 8594,
+  "own_minus_same_role_side": {
+    "mean": 0.03555172699654174,
+    "low": 0.03103411639789621,
+    "high": 0.04013592561338833,
+    "players": 334
+  },
+  "share_more_like_self_than_role_side": 0.8173652694610778,
+  "own_minus_same_role": {
+    "mean": 0.13342668276704,
+    "low": 0.11995020881518274,
+    "high": 0.14765953637748774,
+    "players": 334
+  },
+  "share_more_like_self_than_role": 0.9341317365269461,
+  "sigma_sweep_top1": [
+    {
+      "sigma": 1.0,
+      "top1": 0.0474520804114072
+    },
+    {
+      "sigma": 1.5,
+      "top1": 0.04604955586722768
+    },
+    {
+      "sigma": 2.0,
+      "top1": 0.04862085086489014
+    },
+    {
+      "sigma": 3.0,
+      "top1": 0.046867695184665735
+    }
+  ],
+  "thumbnail_peak_percentiles": {
+    "p50": 0.14997998936923324,
+    "p95": 0.24925397269212848,
+    "p99": 0.28429816567985966,
+    "vmax_used": 0.25
+  },
+  "excess": {
+    "mean": -0.12062880674719667,
+    "low": -0.12767684612995314,
+    "high": -0.11349020760800807,
+    "players": 334
+  },
+  "by_role": {
+    "CB": {
+      "players": 61,
+      "observed": 0.7575594186782837,
+      "null": 0.8837327966573512,
+      "excess": -0.12617338091044342,
+      "same_role": 0.625011759214714,
+      "same_role_side": 0.7273909830656208
+    },
+    "CM": {
+      "players": 25,
+      "observed": 0.7320948839187622,
+      "null": 0.8517893402668113,
+      "excess": -0.11969445157967762,
+      "same_role": 0.6828869247436523,
+      "same_role_side": 0.700654366016388
+    },
+    "DM": {
+      "players": 55,
+      "observed": 0.7627719044685364,
+      "null": 0.860309233915996,
+      "excess": -0.09753734678699262,
+      "same_role": 0.7342550310221585,
+      "same_role_side": 0.7412418582222678
+    },
+    "FB": {
+      "players": 69,
+      "observed": 0.7617305517196655,
+      "null": 0.8863469193888409,
+      "excess": -0.12461637587561195,
+      "same_role": 0.4377286654451619,
+      "same_role_side": 0.7248170233291128
+    },
+    "ST": {
+      "players": 41,
+      "observed": 0.7705503702163696,
+      "null": 0.8614215209723641,
+      "excess": -0.09087116093239725,
+      "same_role": 0.7487894136731218,
+      "same_role_side": 0.750280474744192
+    },
+    "W": {
+      "players": 83,
+      "observed": 0.7091073393821716,
+      "null": 0.8526288519153693,
+      "excess": -0.1435214737542722,
+      "same_role": 0.5834188188414976,
+      "same_role_side": 0.6526526844645121
+    }
+  },
+  "mirrored": {
+    "excess": {
+      "mean": -0.08393675704035483,
+      "low": -0.08681356511228974,
+      "high": -0.08116905794002648,
+      "players": 334
+    },
+    "least_consistent_before": -0.3647834965068078,
+    "least_consistent_after": -0.10694492032704622
+  },
+  "confound": {
+    "naive_vs_touches": {
+      "rho": 0.5728966666575711,
+      "low": 0.4908416587247839,
+      "high": 0.64254259597764,
+      "players": 334
+    },
+    "equal_observed_vs_touches": {
+      "rho": 0.19881843355732182,
+      "low": 0.0977143021190338,
+      "high": 0.2928221734889505,
+      "players": 334
+    },
+    "excess_vs_touches": {
+      "rho": 0.2310830848588297,
+      "low": 0.1274725770968258,
+      "high": 0.32557934189523047,
+      "players": 334
+    }
+  },
+  "stability": {
+    "rank_correlation_at_30_touches": {
+      "rho": 0.9768285937201838,
+      "low": 0.9660688226661633,
+      "high": 0.9832602169655031,
+      "players": 334
+    },
+    "rank_correlation_at_70_touches": {
+      "rho": 0.9667529479436295,
+      "low": 0.9504892774417533,
+      "high": 0.9776347851782615,
+      "players": 305
+    },
+    "odd_even_matches": {
+      "rho": 0.731074680006667,
+      "low": 0.6611036338268822,
+      "high": 0.7921592820362922,
+      "players": 334
+    }
+  },
+  "factors": {
+    "main_group_share": {
+      "rho": 0.43334438018437027,
+      "low": 0.33814128432519575,
+      "high": 0.5223712734407191,
+      "players": 334
+    },
+    "other_side_share": {
+      "rho": -0.5523906940069702,
+      "low": -0.6295420254100885,
+      "high": -0.4688571087722426,
+      "players": 334
+    },
+    "lean_spread": {
+      "rho": -0.9200823846457953,
+      "low": -0.9384464235833057,
+      "high": -0.8950220675443159,
+      "players": 334
+    },
+    "mean_touches": {
+      "rho": 0.2310830848588297,
+      "low": 0.1274725770968258,
+      "high": 0.32557934189523047,
+      "players": 334
+    }
+  },
+  "pair_gap_same_group": {
+    "mean": 0.05238407594817025,
+    "low": 0.03950341164356186,
+    "high": 0.06655670916395527,
+    "players": 210
+  },
+  "pair_gap_same_side": {
+    "mean": 0.17586350682963672,
+    "low": 0.1474017296973457,
+    "high": 0.2042207919093024,
+    "players": 234
+  },
+  "most_consistent": [
+    {
+      "name": "Filipe Luis",
+      "team": "Atlético Madrid",
+      "role": "FB",
+      "matches": 31,
+      "observed": 0.863288938999176,
+      "null": 0.9020037635850429,
+      "excess": -0.038714824585866836,
+      "low": -0.05003733354643669,
+      "high": -0.027752181329741887,
+      "main_group_share": 1.0,
+      "other_side_share": 0.0,
+      "lean_spread": 1.6873742852637361,
+      "excess_mirrored": -0.03851646806769915,
+      "positions": "Left Back 31"
+    },
+    {
+      "name": "Carles Planas",
+      "team": "Celta Vigo",
+      "role": "FB",
+      "matches": 19,
+      "observed": 0.8688823580741882,
+      "null": 0.9081959323465905,
+      "excess": -0.03931357427240223,
+      "low": -0.0573742983827531,
+      "high": -0.022525839265033376,
+      "main_group_share": 1.0,
+      "other_side_share": 0.0,
+      "lean_spread": 1.5048006982894897,
+      "excess_mirrored": -0.040260541622878177,
+      "positions": "Left Back 19"
+    },
+    {
+      "name": "José Gayá",
+      "team": "Valencia",
+      "role": "FB",
+      "matches": 17,
+      "observed": 0.876028299331665,
+      "null": 0.9165012551529271,
+      "excess": -0.04047295582126209,
+      "low": -0.05719117018567066,
+      "high": -0.024204125296985124,
+      "main_group_share": 1.0,
+      "other_side_share": 0.0,
+      "lean_spread": 1.1674304051738582,
+      "excess_mirrored": -0.046980138609509,
+      "positions": "Left Back 17"
+    },
+    {
+      "name": "Aymeric Laporte",
+      "team": "Athletic Club",
+      "role": "CB",
+      "matches": 24,
+      "observed": 0.8495845198631287,
+      "null": 0.8913013357443965,
+      "excess": -0.041716815881267855,
+      "low": -0.058168513288009094,
+      "high": -0.025349778452749883,
+      "main_group_share": 1.0,
+      "other_side_share": 0.0,
+      "lean_spread": 2.754551913539792,
+      "excess_mirrored": -0.04393096472124536,
+      "positions": "Left Center Back 24"
+    },
+    {
+      "name": "Ricardo Costa",
+      "team": "Granada",
+      "role": "CB",
+      "matches": 10,
+      "observed": 0.8474276065826416,
+      "null": 0.8892621844986214,
+      "excess": -0.041834577915979776,
+      "low": -0.053526286428038916,
+      "high": -0.02883029176570795,
+      "main_group_share": 1.0,
+      "other_side_share": 0.0,
+      "lean_spread": 1.8519790457475689,
+      "excess_mirrored": -0.038410708010467864,
+      "positions": "Left Center Back 10"
+    },
+    {
+      "name": "Marcelo",
+      "team": "Real Madrid",
+      "role": "FB",
+      "matches": 28,
+      "observed": 0.865181028842926,
+      "null": 0.9086163341933212,
+      "excess": -0.04343530535039519,
+      "low": -0.057582569617587454,
+      "high": -0.030827263088455403,
+      "main_group_share": 1.0,
+      "other_side_share": 0.0,
+      "lean_spread": 1.6276181468122273,
+      "excess_mirrored": -0.046924299379440426,
+      "positions": "Left Back 28"
+    },
+    {
+      "name": "Dani Castellano",
+      "team": "Las Palmas",
+      "role": "FB",
+      "matches": 26,
+      "observed": 0.8571056127548218,
+      "null": 0.90131315492446,
+      "excess": -0.04420754216963818,
+      "low": -0.05588801700387336,
+      "high": -0.03346933631183535,
+      "main_group_share": 1.0,
+      "other_side_share": 0.0,
+      "lean_spread": 1.8763265262018356,
+      "excess_mirrored": -0.044920731487248844,
+      "positions": "Left Back 20, Left Wing Back 6"
+    },
+    {
+      "name": "Cristiano Piccini",
+      "team": "Real Betis",
+      "role": "FB",
+      "matches": 16,
+      "observed": 0.8508688807487488,
+      "null": 0.8961275391931598,
+      "excess": -0.045258658444411015,
+      "low": -0.06308473755583521,
+      "high": -0.029181554624471362,
+      "main_group_share": 1.0,
+      "other_side_share": 0.0,
+      "lean_spread": 1.8549415889831848,
+      "excess_mirrored": -0.04783348626290185,
+      "positions": "Right Back 16"
+    }
+  ],
+  "least_consistent": [
+    {
+      "name": "Martín Montoya",
+      "team": "Real Betis",
+      "role": "FB",
+      "matches": 13,
+      "observed": 0.40942665934562683,
+      "null": 0.8504386267623628,
+      "excess": -0.441011967416736,
+      "low": -0.5005255651492662,
+      "high": -0.3309116347749538,
+      "main_group_share": 1.0,
+      "other_side_share": 0.46153846153846156,
+      "lean_spread": 30.906569498185885,
+      "excess_mirrored": -0.057115924349811165,
+      "positions": "Left Back 7, Right Back 6"
+    },
+    {
+      "name": "Carlos Vigaray",
+      "team": "Getafe",
+      "role": "FB",
+      "matches": 14,
+      "observed": 0.43750250339508057,
+      "null": 0.8356750636495363,
+      "excess": -0.3981725602544557,
+      "low": -0.4626509368887072,
+      "high": -0.30533030211286694,
+      "main_group_share": 0.7857142857142857,
+      "other_side_share": 0.4285714285714286,
+      "lean_spread": 25.498629213139175,
+      "excess_mirrored": -0.15730591413175887,
+      "positions": "Left Back 6, Right Back 5, Left Center Back 2"
+    },
+    {
+      "name": "Antonio Rukavina",
+      "team": "Villarreal",
+      "role": "FB",
+      "matches": 14,
+      "observed": 0.447263240814209,
+      "null": 0.8402443016535232,
+      "excess": -0.39298106083931417,
+      "low": -0.46791529572780866,
+      "high": -0.2720005525103071,
+      "main_group_share": 0.8571428571428571,
+      "other_side_share": 0.5,
+      "lean_spread": 27.808711882191968,
+      "excess_mirrored": -0.09096310816390096,
+      "positions": "Left Back 7, Right Back 5, Right Midfield 2"
+    },
+    {
+      "name": "Jonny Castro",
+      "team": "Celta Vigo",
+      "role": "FB",
+      "matches": 33,
+      "observed": 0.47417253255844116,
+      "null": 0.8385086681657343,
+      "excess": -0.36433613560729317,
+      "low": -0.41936197254212737,
+      "high": -0.25883127676091144,
+      "main_group_share": 0.9393939393939394,
+      "other_side_share": 0.33333333333333337,
+      "lean_spread": 25.14613172382035,
+      "excess_mirrored": -0.08576378745868629,
+      "positions": "Left Back 20, Right Back 11, Left Center Back 2"
+    },
+    {
+      "name": "Tito",
+      "team": "Rayo Vallecano",
+      "role": "FB",
+      "matches": 28,
+      "observed": 0.46846067905426025,
+      "null": 0.8307520297595639,
+      "excess": -0.3622913507053036,
+      "low": -0.4055175571410753,
+      "high": -0.29703040954257776,
+      "main_group_share": 0.7142857142857143,
+      "other_side_share": 0.3928571428571429,
+      "lean_spread": 24.841549419025245,
+      "excess_mirrored": -0.11238342270276469,
+      "positions": "Left Back 12, Right Back 8, Left Center Back 5"
+    },
+    {
+      "name": "Rúben Vezo",
+      "team": "Valencia",
+      "role": "CB",
+      "matches": 12,
+      "observed": 0.5191017985343933,
+      "null": 0.8568010261722139,
+      "excess": -0.33769922763782056,
+      "low": -0.43879553637214747,
+      "high": -0.12885092721050584,
+      "main_group_share": 0.75,
+      "other_side_share": 0.33333333333333337,
+      "lean_spread": 20.010309779960938,
+      "excess_mirrored": -0.12266215321516283,
+      "positions": "Left Center Back 8, Right Back 3, Right Center Back 1"
+    },
+    {
+      "name": "Iñigo Lekue",
+      "team": "Athletic Club",
+      "role": "FB",
+      "matches": 12,
+      "observed": 0.5107941031455994,
+      "null": 0.8411066273311534,
+      "excess": -0.330312524185554,
+      "low": -0.4815495321977427,
+      "high": -0.11480798336430098,
+      "main_group_share": 0.5833333333333334,
+      "other_side_share": 0.33333333333333337,
+      "lean_spread": 25.466870937491507,
+      "excess_mirrored": -0.08667599397708814,
+      "positions": "Left Back 4, Left Wing 4, Right Back 3"
+    },
+    {
+      "name": "Munir El Haddadi",
+      "team": "Barcelona",
+      "role": "W",
+      "matches": 11,
+      "observed": 0.5553776025772095,
+      "null": 0.8468407479851947,
+      "excess": -0.29146314540798524,
+      "low": -0.43950530450556485,
+      "high": -0.10765609666998288,
+      "main_group_share": 0.8181818181818182,
+      "other_side_share": 0.2222222222222222,
+      "lean_spread": 20.955602097334666,
+      "excess_mirrored": -0.14268905861719683,
+      "positions": "Right Wing 6, Left Wing 2, Center Forward 2"
+    }
+  ],
+  "retrieval": {
+    "all_candidates": {
+      "queries": 8006,
+      "queries_without_candidate": 33,
+      "top1": 0.04779748521941876,
+      "top1_low": 0.04117621297768356,
+      "top1_high": 0.05506760711938724,
+      "top10": 0.2847031393121825,
+      "chance_top1": 0.0026439284243255133
+    },
+    "nearest_is_same_role": 0.6979765176117911,
+    "goalkeepers": {
+      "queries": 550,
+      "queries_without_candidate": 5,
+      "top1": 0.06666666666666667,
+      "top1_low": 0.04336683143374592,
+      "top1_high": 0.0897868058519467,
+      "top10": 0.4387878787878787,
+      "chance_top1": 0.002528141610972242
+    },
+    "same_role_candidates": {
+      "queries": 8006,
+      "queries_without_candidate": 33,
+      "top1": 0.08052294112748772,
+      "top1_low": 0.0706323247848357,
+      "top1_high": 0.09065849697190942,
+      "top10": 0.3948288783412441,
+      "chance_top1": 0.017119061956627307
+    },
+    "same_role_side_candidates": {
+      "queries": 8006,
+      "queries_without_candidate": 33,
+      "top1": 0.12657173786326922,
+      "top1_low": 0.11264419206569405,
+      "top1_high": 0.13968900028166434,
+      "top10": 0.5197768340411357,
+      "chance_top1": 0.04301276271731105
+    },
+    "all_items_all_touches": {
+      "queries": 9532,
+      "queries_without_candidate": 24,
+      "top1": 0.06934536298783046,
+      "top1_low": 0.05784216500747481,
+      "top1_high": 0.08236700948265638,
+      "top10": 0.3151489718841796,
+      "chance_top1": 0.002386712383259831
+    },
+    "all_touches_top1_by_touches": {
+      "10-30": 0.013959390862944163,
+      "101+": 0.09688073394495413,
+      "31-60": 0.025108225108225107,
+      "61-100": 0.043478260869565216
+    }
+  },
+  "items": 10324,
+  "goalkeeper_items": 768,
+  "min_touches": 10,
+  "filter_counts": [
+    {
+      "min_touches": 0,
+      "appearances": 10550,
+      "outfield": 9776
+    },
+    {
+      "min_touches": 1,
+      "appearances": 10535,
+      "outfield": 9761
+    },
+    {
+      "min_touches": 5,
+      "appearances": 10467,
+      "outfield": 9695
+    },
+    {
+      "min_touches": 10,
+      "appearances": 10324,
+      "outfield": 9554
+    },
+    {
+      "min_touches": 20,
+      "appearances": 9967,
+      "outfield": 9202
+    },
+    {
+      "min_touches": 30,
+      "appearances": 9558,
+      "outfield": 8809
+    },
+    {
+      "min_touches": 50,
+      "appearances": 8594,
+      "outfield": 8038
+    }
+  ],
+  "captions": [
+    {
+      "figure": "fig8_consistency.png",
+      "title": "Who plays the same pattern every match?",
+      "caption": "A player's matches on the same side are more alike than matches on opposite sides (similarity gap 0.18)."
+    },
+    {
+      "figure": "fig8b_match_noise.png",
+      "title": "One match is a noisy picture",
+      "caption": "The most similar map from another match is the same player only 4.8% of the time, though chance is 0.3%."
+    }
+  ]
+}

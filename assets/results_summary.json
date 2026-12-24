@@ -1,0 +1,2305 @@
+{
+  "exp1": {
+    "players": 320,
+    "methods": {
+      "image": {
+        "position_agreement": 0.7821875,
+        "top1": 0.309375,
+        "top10": 0.671875
+      },
+      "touches": {
+        "position_agreement": 0.8265625,
+        "top1": 0.521875,
+        "top10": 0.8625
+      },
+      "hog": {
+        "position_agreement": 0.8053125000000001,
+        "top1": 0.275,
+        "top10": 0.759375
+      },
+      "stats": {
+        "position_agreement": 0.7684375,
+        "top1": 0.3875,
+        "top10": 0.809375
+      },
+      "stats_cosine": {
+        "position_agreement": 0.759375,
+        "top1": 0.39375,
+        "top10": 0.76875
+      },
+      "hybrid": {
+        "position_agreement": 0.7975000000000001,
+        "top1": 0.51875,
+        "top10": 0.875
+      },
+      "hybrid_touches": {
+        "position_agreement": 0.809375,
+        "top1": 0.553125,
+        "top10": 0.928125
+      }
+    },
+    "chance": {
+      "position_agreement": 0.17405956112852664,
+      "top1": 0.003125,
+      "top10": 0.03125
+    },
+    "bootstrap": {
+      "touches_minus_image": {
+        "position_agreement": {
+          "diff": 0.044375,
+          "low": 0.028437500000000004,
+          "high": 0.06031249999999999
+        },
+        "top1": {
+          "diff": 0.2125,
+          "low": 0.153125,
+          "high": 0.275
+        },
+        "top10": {
+          "diff": 0.190625,
+          "low": 0.1375,
+          "high": 0.24375
+        }
+      },
+      "touches_minus_stats": {
+        "position_agreement": {
+          "diff": 0.058124999999999996,
+          "low": 0.0346875,
+          "high": 0.0809375
+        },
+        "top1": {
+          "diff": 0.134375,
+          "low": 0.0625,
+          "high": 0.20625
+        },
+        "top10": {
+          "diff": 0.053125,
+          "low": 0.0,
+          "high": 0.10625
+        }
+      },
+      "image_minus_stats": {
+        "position_agreement": {
+          "diff": 0.013750000000000002,
+          "low": -0.009375,
+          "high": 0.036875000000000005
+        },
+        "top1": {
+          "diff": -0.078125,
+          "low": -0.15,
+          "high": -0.00625
+        },
+        "top10": {
+          "diff": -0.1375,
+          "low": -0.2,
+          "high": -0.075
+        }
+      },
+      "hybrid_minus_stats": {
+        "position_agreement": {
+          "diff": 0.0290625,
+          "low": 0.014687500000000001,
+          "high": 0.043437500000000004
+        },
+        "top1": {
+          "diff": 0.13125,
+          "low": 0.08125,
+          "high": 0.18125
+        },
+        "top10": {
+          "diff": 0.065625,
+          "low": 0.028125,
+          "high": 0.103125
+        }
+      },
+      "hybrid_minus_image": {
+        "position_agreement": {
+          "diff": 0.015312500000000001,
+          "low": -0.0024999999999999996,
+          "high": 0.033125
+        },
+        "top1": {
+          "diff": 0.209375,
+          "low": 0.15,
+          "high": 0.26875
+        },
+        "top10": {
+          "diff": 0.203125,
+          "low": 0.153125,
+          "high": 0.253125
+        }
+      },
+      "hybrid_touches_minus_hybrid": {
+        "position_agreement": {
+          "diff": 0.011875,
+          "low": 0.0037499999999999986,
+          "high": 0.020624999999999998
+        },
+        "top1": {
+          "diff": 0.034375,
+          "low": -0.00625,
+          "high": 0.078125
+        },
+        "top10": {
+          "diff": 0.053125,
+          "low": 0.028125,
+          "high": 0.08125
+        }
+      },
+      "hybrid_touches_minus_touches": {
+        "position_agreement": {
+          "diff": -0.0171875,
+          "low": -0.034687499999999996,
+          "high": 2.7755575615628915e-18
+        },
+        "top1": {
+          "diff": 0.03125,
+          "low": -0.0375,
+          "high": 0.1
+        },
+        "top10": {
+          "diff": 0.065625,
+          "low": 0.028125,
+          "high": 0.10625
+        }
+      }
+    },
+    "bootstrap_note": "95% intervals resample players only (paired, gallery fixed); they do not cover the choice of season or split.",
+    "weight_chosen_on_other_players": {
+      "image": {
+        "median_weight": 0.7,
+        "tuned_top1": 0.52,
+        "image_only_top1": 0.30859375000000006,
+        "stats_only_top1": 0.3854062499999999,
+        "share_of_splits_beating_both": 1.0
+      },
+      "touches": {
+        "median_weight": 0.85,
+        "tuned_top1": 0.6459999999999999,
+        "image_only_top1": 0.5264062499999996,
+        "stats_only_top1": 0.3854062499999999,
+        "share_of_splits_beating_both": 1.0
+      }
+    },
+    "team_effect": {
+      "image": {
+        "same_team": 0.0340625,
+        "chance": 0.04764890282131661,
+        "same_team_within_group": 0.0340625,
+        "chance_within_group": 0.037257364143436326
+      },
+      "touches": {
+        "same_team": 0.0409375,
+        "chance": 0.04764890282131661,
+        "same_team_within_group": 0.03937500000000001,
+        "chance_within_group": 0.037257364143436326
+      },
+      "hog": {
+        "same_team": 0.043125000000000004,
+        "chance": 0.04764890282131661,
+        "same_team_within_group": 0.044062500000000004,
+        "chance_within_group": 0.037257364143436326
+      },
+      "stats": {
+        "same_team": 0.0715625,
+        "chance": 0.04764890282131661,
+        "same_team_within_group": 0.06281250000000001,
+        "chance_within_group": 0.037257364143436326
+      },
+      "stats_cosine": {
+        "same_team": 0.0809375,
+        "chance": 0.04764890282131661,
+        "same_team_within_group": 0.0671875,
+        "chance_within_group": 0.037257364143436326
+      },
+      "hybrid": {
+        "same_team": 0.0465625,
+        "chance": 0.04764890282131661,
+        "same_team_within_group": 0.0475,
+        "chance_within_group": 0.037257364143436326
+      },
+      "hybrid_touches": {
+        "same_team": 0.047812499999999994,
+        "chance": 0.04764890282131661,
+        "same_team_within_group": 0.0484375,
+        "chance_within_group": 0.037257364143436326
+      }
+    },
+    "team_effect_bootstrap": {
+      "stats_minus_touches_within_group": {
+        "diff": 0.0234375,
+        "low": 0.0134375,
+        "high": 0.03375
+      },
+      "stats_minus_image_within_group": {
+        "diff": 0.028749999999999998,
+        "low": 0.019062500000000003,
+        "high": 0.03874999999999999
+      }
+    },
+    "mean_overlap_at_10": {
+      "image_vs_touches": 0.5378125,
+      "image_vs_stats": 0.18218750000000003,
+      "image_vs_hog": 0.4296875,
+      "touches_vs_stats": 0.2,
+      "touches_vs_hog": 0.5640625,
+      "stats_vs_hog": 0.1871875
+    },
+    "best_weight_by_top1": {
+      "image": {
+        "image_part": "image",
+        "image_weight": 0.7,
+        "position_agreement": 0.8018750000000001,
+        "top1": 0.540625,
+        "top10": 0.846875
+      },
+      "touches": {
+        "image_part": "touches",
+        "image_weight": 0.85,
+        "position_agreement": 0.8365625000000001,
+        "top1": 0.659375,
+        "top10": 0.934375
+      }
+    }
+  },
+  "exp2": {
+    "ablation": [
+      {
+        "channels": "touches",
+        "position_agreement": 0.8265625,
+        "top1": 0.521875,
+        "top10": 0.8625
+      },
+      {
+        "channels": "passes",
+        "position_agreement": 0.8196875,
+        "top1": 0.4625,
+        "top10": 0.821875
+      },
+      {
+        "channels": "shots",
+        "position_agreement": 0.47468750000000004,
+        "top1": 0.059375,
+        "top10": 0.303125
+      },
+      {
+        "channels": "touches + passes",
+        "position_agreement": 0.8274999999999999,
+        "top1": 0.528125,
+        "top10": 0.853125
+      },
+      {
+        "channels": "touches + shots",
+        "position_agreement": 0.743125,
+        "top1": 0.2375,
+        "top10": 0.571875
+      },
+      {
+        "channels": "passes + shots",
+        "position_agreement": 0.744375,
+        "top1": 0.24375,
+        "top10": 0.584375
+      },
+      {
+        "channels": "touches + passes + shots",
+        "position_agreement": 0.7821875,
+        "top1": 0.309375,
+        "top10": 0.671875
+      }
+    ],
+    "shot_test": {
+      "added_channel_control": {
+        "three_channels_with_shots": {
+          "position_agreement": 0.7821875,
+          "top1": 0.309375,
+          "top10": 0.671875
+        },
+        "three_channels_with_sparse_touches_instead": {
+          "position_agreement": 0.752796875,
+          "top1": 0.13625,
+          "top10": 0.48406249999999995
+        },
+        "touches_plus_passes": {
+          "position_agreement": 0.8274999999999999,
+          "top1": 0.528125,
+          "top10": 0.853125
+        },
+        "sparse_touches_channel_minus_touches_plus_passes": {
+          "position_agreement": {
+            "diff": -0.07470312499999997,
+            "low": -0.08732812499999998,
+            "high": -0.062390234375
+          },
+          "top1": {
+            "diff": -0.39187500000000003,
+            "low": -0.441875,
+            "high": -0.34124609375
+          },
+          "top10": {
+            "diff": -0.3690625,
+            "low": -0.41109765625000005,
+            "high": -0.32734375
+          }
+        },
+        "shot_channel_minus_sparse_touches_channel": {
+          "position_agreement": {
+            "diff": 0.029390624999999983,
+            "low": 0.015921874999999988,
+            "high": 0.04237539062499996
+          },
+          "top1": {
+            "diff": 0.173125,
+            "low": 0.12952734375,
+            "high": 0.21734375000000003
+          },
+          "top10": {
+            "diff": 0.1878125,
+            "low": 0.13999999999999999,
+            "high": 0.23687890624999997
+          }
+        },
+        "top10_change_from_adding_shots_by_shot_quartile": [
+          -0.3875,
+          -0.175,
+          -0.125,
+          -0.0375
+        ]
+      },
+      "median_shots_per_player_season": 17.0,
+      "median_shots_per_half": 9.0,
+      "median_touches_per_player_season": 2786.5,
+      "players_with_no_shot_in_a_half": 15,
+      "own_halves_similarity": {
+        "touches": 0.9779710787443339,
+        "passes": 0.9702590421997688,
+        "shots": 0.805123978612704
+      },
+      "margin_over_others": {
+        "touches": 0.2408205042994525,
+        "passes": 0.24717177942060778,
+        "shots": 0.1502381168244565
+      },
+      "corr_min_half_shots_vs_margin": {
+        "rho": 0.29867512783089156,
+        "p": 5.128951241763013e-08
+      },
+      "by_shot_quartile": [
+        {
+          "quartile": 1,
+          "players": 80,
+          "shots_min": 0,
+          "shots_max": 9,
+          "own_halves_similarity": 0.562421575454364,
+          "margin_over_others": 0.03270327124985667,
+          "shots_top10": 0.15,
+          "touches_top10": 0.7625,
+          "shots_position": 0.48
+        },
+        {
+          "quartile": 2,
+          "players": 80,
+          "shots_min": 9,
+          "shots_max": 17,
+          "own_halves_similarity": 0.8287956189778749,
+          "margin_over_others": 0.17448179698651525,
+          "shots_top10": 0.2,
+          "touches_top10": 0.8,
+          "shots_position": 0.45249999999999996
+        },
+        {
+          "quartile": 3,
+          "players": 80,
+          "shots_min": 17,
+          "shots_max": 32,
+          "own_halves_similarity": 0.8886356366919003,
+          "margin_over_others": 0.1907490609610376,
+          "shots_top10": 0.2625,
+          "touches_top10": 0.9,
+          "shots_position": 0.42125
+        },
+        {
+          "quartile": 4,
+          "players": 80,
+          "shots_min": 33,
+          "shots_max": 219,
+          "own_halves_similarity": 0.9406430833266771,
+          "margin_over_others": 0.20301833810041653,
+          "shots_top10": 0.6,
+          "touches_top10": 0.9875,
+          "shots_position": 0.5449999999999999
+        }
+      ],
+      "shot_channel_high_vs_low": {
+        "all_players": {
+          "high_shot": {
+            "position_agreement": 0.48427672955974843,
+            "top1": 0.10062893081761007,
+            "top10": 0.4276729559748428
+          },
+          "low_shot": {
+            "position_agreement": 0.46521739130434786,
+            "top1": 0.018633540372670808,
+            "top10": 0.18012422360248448
+          }
+        },
+        "within_position_group": {
+          "high_shot": {
+            "position_agreement": 0.4759740259740263,
+            "top1": 0.09740259740259741,
+            "top10": 0.4155844155844156
+          },
+          "low_shot": {
+            "position_agreement": 0.47349397590361414,
+            "top1": 0.024096385542168676,
+            "top10": 0.19879518072289157
+          }
+        }
+      },
+      "shots_only": {
+        "position_agreement": 0.47468750000000004,
+        "top1": 0.059375,
+        "top10": 0.303125
+      },
+      "touches_subsampled_to_shot_count": {
+        "position_agreement": 0.57396875,
+        "top1": 0.045468749999999995,
+        "top10": 0.22281250000000002
+      },
+      "touches_full": {
+        "position_agreement": 0.8265625,
+        "top1": 0.521875,
+        "top10": 0.8625
+      },
+      "subsampled_touches_minus_shots": {
+        "position_agreement": {
+          "diff": 0.09928125000000002,
+          "low": 0.07192187500000002,
+          "high": 0.127516015625
+        },
+        "top1": {
+          "diff": -0.013906249999999998,
+          "low": -0.040625,
+          "high": 0.010625000000000002
+        },
+        "top10": {
+          "diff": -0.0803125,
+          "low": -0.12765625,
+          "high": -0.03421875
+        }
+      },
+      "touches_plus_passes_minus_touches": {
+        "position_agreement": {
+          "diff": 0.0009375,
+          "low": -0.005,
+          "high": 0.0071874999999999994
+        },
+        "top1": {
+          "diff": 0.00625,
+          "low": -0.025,
+          "high": 0.0375
+        },
+        "top10": {
+          "diff": -0.009375,
+          "low": -0.03125,
+          "high": 0.0125
+        }
+      },
+      "three_channels_minus_touches_plus_passes": {
+        "position_agreement": {
+          "diff": -0.0453125,
+          "low": -0.0615625,
+          "high": -0.02936718750000011
+        },
+        "top1": {
+          "diff": -0.21875,
+          "low": -0.28125,
+          "high": -0.159375
+        },
+        "top10": {
+          "diff": -0.18125,
+          "low": -0.2375,
+          "high": -0.128125
+        }
+      }
+    },
+    "verdict": "supported for self-retrieval: equally few touches retrieve the same player no better than shot origins do; but shot origins say less about position than the same number of touches, so sparsity is not the whole story there; as a third channel, equally sparse touches hurt the image at least as much as shots do"
+  },
+  "exp3": [
+    {
+      "features": "3 channels",
+      "grid": "12x8",
+      "sigma_cells": 0,
+      "sigma_pitch_units": 0.0,
+      "position_agreement": 0.7368750000000001,
+      "top1": 0.18125,
+      "top10": 0.51875
+    },
+    {
+      "features": "touches only",
+      "grid": "12x8",
+      "sigma_cells": 0,
+      "sigma_pitch_units": 0.0,
+      "position_agreement": 0.8200000000000001,
+      "top1": 0.45,
+      "top10": 0.803125
+    },
+    {
+      "features": "3 channels",
+      "grid": "12x8",
+      "sigma_cells": 1,
+      "sigma_pitch_units": 10.0,
+      "position_agreement": 0.7990625000000001,
+      "top1": 0.29375,
+      "top10": 0.69375
+    },
+    {
+      "features": "touches only",
+      "grid": "12x8",
+      "sigma_cells": 1,
+      "sigma_pitch_units": 10.0,
+      "position_agreement": 0.8256250000000002,
+      "top1": 0.465625,
+      "top10": 0.846875
+    },
+    {
+      "features": "3 channels",
+      "grid": "12x8",
+      "sigma_cells": 2,
+      "sigma_pitch_units": 20.0,
+      "position_agreement": 0.7975,
+      "top1": 0.284375,
+      "top10": 0.721875
+    },
+    {
+      "features": "touches only",
+      "grid": "12x8",
+      "sigma_cells": 2,
+      "sigma_pitch_units": 20.0,
+      "position_agreement": 0.8096875000000001,
+      "top1": 0.35,
+      "top10": 0.79375
+    },
+    {
+      "features": "3 channels",
+      "grid": "24x16",
+      "sigma_cells": 0,
+      "sigma_pitch_units": 0.0,
+      "position_agreement": 0.7231249999999999,
+      "top1": 0.134375,
+      "top10": 0.440625
+    },
+    {
+      "features": "touches only",
+      "grid": "24x16",
+      "sigma_cells": 0,
+      "sigma_pitch_units": 0.0,
+      "position_agreement": 0.8040625,
+      "top1": 0.275,
+      "top10": 0.63125
+    },
+    {
+      "features": "3 channels",
+      "grid": "24x16",
+      "sigma_cells": 1,
+      "sigma_pitch_units": 5.0,
+      "position_agreement": 0.7821875,
+      "top1": 0.309375,
+      "top10": 0.671875
+    },
+    {
+      "features": "touches only",
+      "grid": "24x16",
+      "sigma_cells": 1,
+      "sigma_pitch_units": 5.0,
+      "position_agreement": 0.8265625,
+      "top1": 0.521875,
+      "top10": 0.8625
+    },
+    {
+      "features": "3 channels",
+      "grid": "24x16",
+      "sigma_cells": 2,
+      "sigma_pitch_units": 10.0,
+      "position_agreement": 0.7946875,
+      "top1": 0.334375,
+      "top10": 0.728125
+    },
+    {
+      "features": "touches only",
+      "grid": "24x16",
+      "sigma_cells": 2,
+      "sigma_pitch_units": 10.0,
+      "position_agreement": 0.8246874999999999,
+      "top1": 0.48125,
+      "top10": 0.85
+    },
+    {
+      "features": "3 channels",
+      "grid": "48x32",
+      "sigma_cells": 0,
+      "sigma_pitch_units": 0.0,
+      "position_agreement": 0.7409375,
+      "top1": 0.10625,
+      "top10": 0.43125
+    },
+    {
+      "features": "touches only",
+      "grid": "48x32",
+      "sigma_cells": 0,
+      "sigma_pitch_units": 0.0,
+      "position_agreement": 0.774375,
+      "top1": 0.134375,
+      "top10": 0.446875
+    },
+    {
+      "features": "3 channels",
+      "grid": "48x32",
+      "sigma_cells": 1,
+      "sigma_pitch_units": 2.5,
+      "position_agreement": 0.7471875,
+      "top1": 0.240625,
+      "top10": 0.59375
+    },
+    {
+      "features": "touches only",
+      "grid": "48x32",
+      "sigma_cells": 1,
+      "sigma_pitch_units": 2.5,
+      "position_agreement": 0.8253124999999999,
+      "top1": 0.43125,
+      "top10": 0.803125
+    },
+    {
+      "features": "3 channels",
+      "grid": "48x32",
+      "sigma_cells": 2,
+      "sigma_pitch_units": 5.0,
+      "position_agreement": 0.78,
+      "top1": 0.31875,
+      "top10": 0.675
+    },
+    {
+      "features": "touches only",
+      "grid": "48x32",
+      "sigma_cells": 2,
+      "sigma_pitch_units": 5.0,
+      "position_agreement": 0.8256249999999999,
+      "top1": 0.521875,
+      "top10": 0.86875
+    }
+  ],
+  "exp4": {
+    "players_flipped": 157,
+    "players_whose_halves_flip_differently": 37,
+    "results": {
+      "touches": {
+        "before": {
+          "position_agreement": 0.8265625,
+          "top1": 0.521875,
+          "top10": 0.8625,
+          "same_side": 0.890742285237698
+        },
+        "after": {
+          "position_agreement": 0.8421875,
+          "top1": 0.4625,
+          "top10": 0.8125,
+          "same_side": 0.5135467980295566
+        },
+        "after_minus_before": {
+          "position_agreement": {
+            "diff": 0.015625,
+            "low": 0.007187499999999998,
+            "high": 0.024375
+          },
+          "top1": {
+            "diff": -0.059375,
+            "low": -0.090625,
+            "high": -0.028125
+          },
+          "top10": {
+            "diff": -0.05,
+            "low": -0.08125,
+            "high": -0.021875
+          }
+        },
+        "after_with_season_flip_for_both_halves": {
+          "position_agreement": 0.8421875,
+          "top1": 0.45625,
+          "top10": 0.809375
+        },
+        "season_flip_minus_before": {
+          "position_agreement": {
+            "diff": 0.015625,
+            "low": 0.007187499999999998,
+            "high": 0.024375
+          },
+          "top1": {
+            "diff": -0.065625,
+            "low": -0.09375,
+            "high": -0.040625
+          },
+          "top10": {
+            "diff": -0.053125,
+            "low": -0.08125,
+            "high": -0.028125
+          }
+        }
+      },
+      "image": {
+        "before": {
+          "position_agreement": 0.7821875,
+          "top1": 0.309375,
+          "top10": 0.671875,
+          "same_side": 0.8535969709718132
+        },
+        "after": {
+          "position_agreement": 0.7884375,
+          "top1": 0.25,
+          "top10": 0.546875,
+          "same_side": 0.5002089427496866
+        },
+        "after_minus_before": {
+          "position_agreement": {
+            "diff": 0.00625,
+            "low": -0.005007812499999996,
+            "high": 0.0178125
+          },
+          "top1": {
+            "diff": -0.059375,
+            "low": -0.09375,
+            "high": -0.025
+          },
+          "top10": {
+            "diff": -0.125,
+            "low": -0.1625,
+            "high": -0.090625
+          }
+        },
+        "after_with_season_flip_for_both_halves": {
+          "position_agreement": 0.7884375,
+          "top1": 0.275,
+          "top10": 0.571875
+        },
+        "season_flip_minus_before": {
+          "position_agreement": {
+            "diff": 0.00625,
+            "low": -0.005007812499999996,
+            "high": 0.0178125
+          },
+          "top1": {
+            "diff": -0.034375,
+            "low": -0.065625,
+            "high": -0.00625
+          },
+          "top10": {
+            "diff": -0.1,
+            "low": -0.1375,
+            "high": -0.06875
+          }
+        }
+      }
+    },
+    "opposite_side_share_of_top5": {
+      "before": 0.08698884758364314,
+      "after": 0.4379182156133829
+    },
+    "examples": [
+      {
+        "idx": 36,
+        "name": "Lionel Messi",
+        "team": "Barcelona",
+        "position": "Right Wing",
+        "flipped": true,
+        "before": [
+          {
+            "idx": 47,
+            "name": "Iago Aspas",
+            "team": "Celta Vigo",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 73,
+            "name": "Felipe Caicedo",
+            "team": "Espanyol",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 7,
+            "name": "Iñaki Williams",
+            "team": "Athletic Club",
+            "position": "Right Wing"
+          },
+          {
+            "idx": 12,
+            "name": "Raúl García",
+            "team": "Athletic Club",
+            "position": "Center Attacking Midfield"
+          },
+          {
+            "idx": 218,
+            "name": "Gareth Bale",
+            "team": "Real Madrid",
+            "position": "Right Wing"
+          }
+        ],
+        "after": [
+          {
+            "idx": 215,
+            "name": "Cristiano Ronaldo",
+            "team": "Real Madrid",
+            "position": "Left Wing"
+          },
+          {
+            "idx": 129,
+            "name": "Sergio Araujo",
+            "team": "Las Palmas",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 47,
+            "name": "Iago Aspas",
+            "team": "Celta Vigo",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 177,
+            "name": "Luis Alberto",
+            "team": "RC Deportivo La Coruña",
+            "position": "Center Attacking Midfield"
+          },
+          {
+            "idx": 132,
+            "name": "Willian José",
+            "team": "Las Palmas",
+            "position": "Center Forward"
+          }
+        ],
+        "new_twins": [
+          {
+            "idx": 215,
+            "name": "Cristiano Ronaldo",
+            "team": "Real Madrid",
+            "position": "Left Wing"
+          },
+          {
+            "idx": 129,
+            "name": "Sergio Araujo",
+            "team": "Las Palmas",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 177,
+            "name": "Luis Alberto",
+            "team": "RC Deportivo La Coruña",
+            "position": "Center Attacking Midfield"
+          },
+          {
+            "idx": 132,
+            "name": "Willian José",
+            "team": "Las Palmas",
+            "position": "Center Forward"
+          }
+        ]
+      },
+      {
+        "idx": 38,
+        "name": "Neymar",
+        "team": "Barcelona",
+        "position": "Left Wing",
+        "flipped": false,
+        "before": [
+          {
+            "idx": 52,
+            "name": "Nolito",
+            "team": "Celta Vigo",
+            "position": "Left Wing"
+          },
+          {
+            "idx": 71,
+            "name": "Burgui",
+            "team": "Espanyol",
+            "position": "Left Wing"
+          },
+          {
+            "idx": 69,
+            "name": "Takashi Inui",
+            "team": "Eibar",
+            "position": "Left Wing"
+          },
+          {
+            "idx": 177,
+            "name": "Luis Alberto",
+            "team": "RC Deportivo La Coruña",
+            "position": "Center Attacking Midfield"
+          },
+          {
+            "idx": 265,
+            "name": "Yevgen Konoplyanka",
+            "team": "Sevilla",
+            "position": "Left Wing"
+          }
+        ],
+        "after": [
+          {
+            "idx": 52,
+            "name": "Nolito",
+            "team": "Celta Vigo",
+            "position": "Left Wing"
+          },
+          {
+            "idx": 7,
+            "name": "Iñaki Williams",
+            "team": "Athletic Club",
+            "position": "Right Wing"
+          },
+          {
+            "idx": 300,
+            "name": "Sofiane Feghouli",
+            "team": "Valencia",
+            "position": "Right Wing"
+          },
+          {
+            "idx": 71,
+            "name": "Burgui",
+            "team": "Espanyol",
+            "position": "Left Wing"
+          },
+          {
+            "idx": 65,
+            "name": "Keko",
+            "team": "Eibar",
+            "position": "Right Midfield"
+          }
+        ],
+        "new_twins": [
+          {
+            "idx": 7,
+            "name": "Iñaki Williams",
+            "team": "Athletic Club",
+            "position": "Right Wing"
+          },
+          {
+            "idx": 300,
+            "name": "Sofiane Feghouli",
+            "team": "Valencia",
+            "position": "Right Wing"
+          },
+          {
+            "idx": 65,
+            "name": "Keko",
+            "team": "Eibar",
+            "position": "Right Midfield"
+          }
+        ]
+      },
+      {
+        "idx": 215,
+        "name": "Cristiano Ronaldo",
+        "team": "Real Madrid",
+        "position": "Left Wing",
+        "flipped": false,
+        "before": [
+          {
+            "idx": 221,
+            "name": "Karim Benzema",
+            "team": "Real Madrid",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 239,
+            "name": "Jonathas",
+            "team": "Real Sociedad",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 212,
+            "name": "Rubén Castro",
+            "team": "Real Betis",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 129,
+            "name": "Sergio Araujo",
+            "team": "Las Palmas",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 177,
+            "name": "Luis Alberto",
+            "team": "RC Deportivo La Coruña",
+            "position": "Center Attacking Midfield"
+          }
+        ],
+        "after": [
+          {
+            "idx": 221,
+            "name": "Karim Benzema",
+            "team": "Real Madrid",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 239,
+            "name": "Jonathas",
+            "team": "Real Sociedad",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 212,
+            "name": "Rubén Castro",
+            "team": "Real Betis",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 129,
+            "name": "Sergio Araujo",
+            "team": "Las Palmas",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 177,
+            "name": "Luis Alberto",
+            "team": "RC Deportivo La Coruña",
+            "position": "Center Attacking Midfield"
+          }
+        ],
+        "new_twins": []
+      },
+      {
+        "idx": 218,
+        "name": "Gareth Bale",
+        "team": "Real Madrid",
+        "position": "Right Wing",
+        "flipped": true,
+        "before": [
+          {
+            "idx": 296,
+            "name": "Rodrigo",
+            "team": "Valencia",
+            "position": "Right Wing"
+          },
+          {
+            "idx": 9,
+            "name": "Markel Susaeta",
+            "team": "Athletic Club",
+            "position": "Right Wing"
+          },
+          {
+            "idx": 311,
+            "name": "Léo Baptistão",
+            "team": "Villarreal",
+            "position": "Right Center Forward"
+          },
+          {
+            "idx": 74,
+            "name": "Gerard Moreno",
+            "team": "Espanyol",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 44,
+            "name": "Fabián Orellana",
+            "team": "Celta Vigo",
+            "position": "Right Wing"
+          }
+        ],
+        "after": [
+          {
+            "idx": 212,
+            "name": "Rubén Castro",
+            "team": "Real Betis",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 296,
+            "name": "Rodrigo",
+            "team": "Valencia",
+            "position": "Right Wing"
+          },
+          {
+            "idx": 155,
+            "name": "Duje Čop",
+            "team": "Málaga",
+            "position": "Right Center Forward"
+          },
+          {
+            "idx": 9,
+            "name": "Markel Susaeta",
+            "team": "Athletic Club",
+            "position": "Right Wing"
+          },
+          {
+            "idx": 177,
+            "name": "Luis Alberto",
+            "team": "RC Deportivo La Coruña",
+            "position": "Center Attacking Midfield"
+          }
+        ],
+        "new_twins": [
+          {
+            "idx": 212,
+            "name": "Rubén Castro",
+            "team": "Real Betis",
+            "position": "Center Forward"
+          },
+          {
+            "idx": 155,
+            "name": "Duje Čop",
+            "team": "Málaga",
+            "position": "Right Center Forward"
+          },
+          {
+            "idx": 177,
+            "name": "Luis Alberto",
+            "team": "RC Deportivo La Coruña",
+            "position": "Center Attacking Midfield"
+          }
+        ]
+      }
+    ],
+    "new_cross_side_pairs": [
+      {
+        "left": {
+          "idx": 127,
+          "name": "Pedro Bigas",
+          "team": "Las Palmas",
+          "position": "Left Center Back"
+        },
+        "right": {
+          "idx": 299,
+          "name": "Shkodran Mustafi",
+          "team": "Valencia",
+          "position": "Right Center Back"
+        },
+        "similarity": 0.9945385118395315,
+        "similarity_before": 0.5519188806384001
+      },
+      {
+        "left": {
+          "idx": 224,
+          "name": "Marcelo",
+          "team": "Real Madrid",
+          "position": "Left Back"
+        },
+        "right": {
+          "idx": 30,
+          "name": "Dani Alves",
+          "team": "Barcelona",
+          "position": "Right Back"
+        },
+        "similarity": 0.9944298931179607,
+        "similarity_before": 0.15350766514756198
+      },
+      {
+        "left": {
+          "idx": 179,
+          "name": "Pedro Mosquera",
+          "team": "RC Deportivo La Coruña",
+          "position": "Left Defensive Midfield"
+        },
+        "right": {
+          "idx": 156,
+          "name": "Fernando Tissone",
+          "team": "Málaga",
+          "position": "Right Defensive Midfield"
+        },
+        "similarity": 0.9928459007056812,
+        "similarity_before": 0.9711416381029832
+      }
+    ]
+  },
+  "exp5": {
+    "gallery": "only players of the query's position group",
+    "chance": {
+      "top1": 0.01875,
+      "top10": 0.1875
+    },
+    "variants": {
+      "mirrored": {
+        "raw": {
+          "top1": 0.496875,
+          "top10": 0.834375
+        },
+        "residual_half_means": {
+          "top1": 0.48125,
+          "top10": 0.875
+        },
+        "residual_season_means": {
+          "top1": 0.478125,
+          "top10": 0.865625
+        },
+        "residual_minus_raw": {
+          "top1": {
+            "diff": -0.015625,
+            "low": -0.0625,
+            "high": 0.03125
+          },
+          "top10": {
+            "diff": 0.040625,
+            "low": 0.009375,
+            "high": 0.071875
+          }
+        }
+      },
+      "as_played": {
+        "raw": {
+          "top1": 0.559375,
+          "top10": 0.878125
+        },
+        "residual_half_means": {
+          "top1": 0.540625,
+          "top10": 0.865625
+        },
+        "residual_season_means": {
+          "top1": 0.528125,
+          "top10": 0.859375
+        },
+        "residual_minus_raw": {
+          "top1": {
+            "diff": -0.01875,
+            "low": -0.0625,
+            "high": 0.025
+          },
+          "top10": {
+            "diff": -0.0125,
+            "low": -0.04375,
+            "high": 0.01875
+          }
+        }
+      }
+    },
+    "share_of_residual_top5_also_in_raw_top5": 0.624375,
+    "examples": [
+      {
+        "name": "Lionel Messi",
+        "group": "W",
+        "within_role_raw": [
+          "Cristiano Ronaldo",
+          "Jonathan Viera",
+          "Neymar",
+          "Iñaki Williams",
+          "Iker Muniain"
+        ],
+        "within_role_after_removing_mean": [
+          "Cristiano Ronaldo",
+          "Neymar",
+          "Jonathan Viera",
+          "Iñaki Williams",
+          "Iker Muniain"
+        ]
+      },
+      {
+        "name": "Sergio Busquets",
+        "group": "DM",
+        "within_role_raw": [
+          "Casemiro",
+          "Augusto Fernández",
+          "Marcelo Díaz",
+          "Roque Mesa",
+          "Nemanja Radoja"
+        ],
+        "within_role_after_removing_mean": [
+          "Casemiro",
+          "Augusto Fernández",
+          "Marcelo Díaz",
+          "Roque Mesa",
+          "Nemanja Radoja"
+        ]
+      },
+      {
+        "name": "Cristiano Ronaldo",
+        "group": "W",
+        "within_role_raw": [
+          "Gareth Bale",
+          "Sabin Merino",
+          "Rodrigo",
+          "Lionel Messi",
+          "Iñaki Williams"
+        ],
+        "within_role_after_removing_mean": [
+          "Gareth Bale",
+          "Lionel Messi",
+          "Sabin Merino",
+          "Rodrigo",
+          "Ángel Correa"
+        ]
+      },
+      {
+        "name": "Antoine Griezmann",
+        "group": "ST",
+        "within_role_raw": [
+          "Gerard Moreno",
+          "Cédric Bakambu",
+          "Víctor Casadesús",
+          "Deyverson",
+          "Youssef El-Arabi"
+        ],
+        "within_role_after_removing_mean": [
+          "Víctor Casadesús",
+          "Cédric Bakambu",
+          "Adalberto Peñaranda",
+          "Carlos Castro",
+          "Gerard Moreno"
+        ]
+      }
+    ]
+  },
+  "exp6": {
+    "mean_overlap": 0.18218750000000003,
+    "zero_overlap_players": 42,
+    "touches_vs_stats_mean_overlap": 0.2,
+    "messi_overlap": 0.2,
+    "why_they_differ": {
+      "image_twins": {
+        "same_side_share": 0.8535969709718132,
+        "mean_gap_in_touches_per90": 26.823173928385877,
+        "mean_zone_difference": 0.12912624844898668
+      },
+      "stats_twins": {
+        "same_side_share": 0.48954489544895446,
+        "mean_gap_in_touches_per90": 12.520524936371544,
+        "mean_zone_difference": 0.3003574720819867
+      }
+    },
+    "mirrored_image_vs_stats_mean_overlap": 0.1990625,
+    "mirrored_minus_as_played_overlap": {
+      "diff": 0.016875,
+      "low": 0.005000000000000003,
+      "high": 0.028749999999999998
+    },
+    "by_group": {
+      "CB": {
+        "players": 62,
+        "mean_overlap": 0.1693548387096774,
+        "zero_share": 0.14516129032258066
+      },
+      "FB": {
+        "players": 69,
+        "mean_overlap": 0.1333333333333333,
+        "zero_share": 0.21739130434782608
+      },
+      "DM": {
+        "players": 52,
+        "mean_overlap": 0.22500000000000003,
+        "zero_share": 0.11538461538461539
+      },
+      "CM": {
+        "players": 31,
+        "mean_overlap": 0.16774193548387095,
+        "zero_share": 0.0967741935483871
+      },
+      "W": {
+        "players": 63,
+        "mean_overlap": 0.15555555555555553,
+        "zero_share": 0.1111111111111111
+      },
+      "ST": {
+        "players": 43,
+        "mean_overlap": 0.2767441860465116,
+        "zero_share": 0.046511627906976744
+      }
+    },
+    "corr_with_minutes": {
+      "rho": -0.011156276540085698,
+      "p": 0.8424232987148819
+    },
+    "corr_with_season_touches": {
+      "rho": -0.06612478287198316,
+      "p": 0.2381838143758979
+    },
+    "corr_with_touches_per90": {
+      "rho": -0.11527251464950605,
+      "p": 0.0393161520242211
+    },
+    "team_level_corr_with_pass_share": {
+      "rho": -0.25592790118544456,
+      "p": 0.2761033212532249
+    },
+    "teams": 20,
+    "cases": [
+      {
+        "idx": 36,
+        "name": "Lionel Messi",
+        "team": "Barcelona",
+        "position": "Right Wing",
+        "overlap_at_10": 0.2,
+        "image_twins": [
+          {
+            "idx": 47,
+            "name": "Iago Aspas",
+            "group": "ST"
+          },
+          {
+            "idx": 316,
+            "name": "Roberto Soldado",
+            "group": "ST"
+          },
+          {
+            "idx": 218,
+            "name": "Gareth Bale",
+            "group": "W"
+          },
+          {
+            "idx": 44,
+            "name": "Fabián Orellana",
+            "group": "W"
+          },
+          {
+            "idx": 277,
+            "name": "Miguel Ángel Guerrero",
+            "group": "ST"
+          }
+        ],
+        "stats_twins": [
+          {
+            "idx": 38,
+            "name": "Neymar",
+            "group": "W"
+          },
+          {
+            "idx": 219,
+            "name": "Isco",
+            "group": "CM"
+          },
+          {
+            "idx": 44,
+            "name": "Fabián Orellana",
+            "group": "W"
+          },
+          {
+            "idx": 123,
+            "name": "Jonathan Viera",
+            "group": "W"
+          },
+          {
+            "idx": 218,
+            "name": "Gareth Bale",
+            "group": "W"
+          }
+        ],
+        "statistics_that_differ_most": [
+          {
+            "stat": "duels",
+            "player": 0.6996919706223607,
+            "image_twins_mean": 4.812836038318473,
+            "stats_twins_mean": 2.7332228837085153,
+            "player_z": -2.5615594276156917,
+            "image_twins_z": 0.6188727606965443,
+            "share_of_extra_distance": 0.20816894418926332
+          },
+          {
+            "stat": "carries",
+            "player": 66.24810794574442,
+            "image_twins_mean": 32.068867039022855,
+            "stats_twins_mean": 49.875352047957776,
+            "player_z": 3.160500847816293,
+            "image_twins_z": -0.11326610682024094,
+            "share_of_extra_distance": 0.16626011345325337
+          },
+          {
+            "stat": "dribbles",
+            "player": 7.6648074963631325,
+            "image_twins_mean": 2.8204420712461187,
+            "stats_twins_mean": 5.1032484314418785,
+            "player_z": 3.8553002109343315,
+            "image_twins_z": 0.6289794731189452,
+            "share_of_extra_distance": 0.14796308252762547
+          }
+        ],
+        "regions": {
+          "image_twins": {
+            "zone": "centre attacking",
+            "player_share": 0.2760937946811553,
+            "twins_mean_share": 0.19128054413251663,
+            "total_zone_difference": 0.19449221927842436
+          },
+          "stats_twins": {
+            "zone": "left middle",
+            "player_share": 0.01930225907921075,
+            "twins_mean_share": 0.21601527225740602,
+            "total_zone_difference": 0.4326254709470696
+          }
+        }
+      },
+      {
+        "idx": 212,
+        "name": "Rubén Castro",
+        "team": "Real Betis",
+        "position": "Center Forward",
+        "overlap_at_10": 0.0,
+        "image_twins": [
+          {
+            "idx": 60,
+            "name": "Borja Bastón",
+            "group": "ST"
+          },
+          {
+            "idx": 215,
+            "name": "Cristiano Ronaldo",
+            "group": "W"
+          },
+          {
+            "idx": 17,
+            "name": "Fernando Torres",
+            "group": "ST"
+          },
+          {
+            "idx": 155,
+            "name": "Duje Čop",
+            "group": "ST"
+          },
+          {
+            "idx": 186,
+            "name": "Javi Guerra",
+            "group": "ST"
+          }
+        ],
+        "stats_twins": [
+          {
+            "idx": 132,
+            "name": "Willian José",
+            "group": "ST"
+          },
+          {
+            "idx": 295,
+            "name": "Paco Alcácer",
+            "group": "ST"
+          },
+          {
+            "idx": 257,
+            "name": "Kévin Gameiro",
+            "group": "ST"
+          },
+          {
+            "idx": 152,
+            "name": "Charles",
+            "group": "ST"
+          },
+          {
+            "idx": 176,
+            "name": "Lucas Pérez",
+            "group": "ST"
+          }
+        ],
+        "statistics_that_differ_most": [
+          {
+            "stat": "duels",
+            "player": 2.250586090127637,
+            "image_twins_mean": 5.189908309467612,
+            "stats_twins_mean": 4.401914800588096,
+            "player_z": -1.362351839173115,
+            "image_twins_z": 0.9104387182085697,
+            "share_of_extra_distance": 0.28435024766692835
+          },
+          {
+            "stat": "pressures",
+            "player": 6.137962063984466,
+            "image_twins_mean": 15.854828898651343,
+            "stats_twins_mean": 12.449447486309662,
+            "player_z": -1.6544434054447956,
+            "image_twins_z": 0.2928621995897345,
+            "share_of_extra_distance": 0.21448408179668263
+          },
+          {
+            "stat": "blocks",
+            "player": 0.5370716805986407,
+            "image_twins_mean": 1.2974204906706965,
+            "stats_twins_mean": 0.9474858416462089,
+            "player_z": -2.200548333832958,
+            "image_twins_z": -0.836491748289993,
+            "share_of_extra_distance": 0.11270764133771445
+          }
+        ],
+        "regions": {
+          "image_twins": {
+            "zone": "left attacking",
+            "player_share": 0.21615028055623323,
+            "twins_mean_share": 0.1573564229142705,
+            "total_zone_difference": 0.07588267183715908
+          },
+          "stats_twins": {
+            "zone": "left attacking",
+            "player_share": 0.21615028055623323,
+            "twins_mean_share": 0.10666447819645261,
+            "total_zone_difference": 0.1718905556539867
+          }
+        }
+      },
+      {
+        "idx": 49,
+        "name": "Jonny Castro",
+        "team": "Celta Vigo",
+        "position": "Left Back",
+        "overlap_at_10": 0.0,
+        "image_twins": [
+          {
+            "idx": 195,
+            "name": "Tito",
+            "group": "FB"
+          },
+          {
+            "idx": 190,
+            "name": "Nacho Martínez",
+            "group": "FB"
+          },
+          {
+            "idx": 8,
+            "name": "Iñigo Lekue",
+            "group": "FB"
+          },
+          {
+            "idx": 124,
+            "name": "Momo",
+            "group": "W"
+          },
+          {
+            "idx": 184,
+            "name": "Bebé",
+            "group": "W"
+          }
+        ],
+        "stats_twins": [
+          {
+            "idx": 210,
+            "name": "Martín Montoya",
+            "group": "FB"
+          },
+          {
+            "idx": 118,
+            "name": "Dani Castellano",
+            "group": "FB"
+          },
+          {
+            "idx": 46,
+            "name": "Hugo Mallo",
+            "group": "FB"
+          },
+          {
+            "idx": 11,
+            "name": "Mikel San José",
+            "group": "DM"
+          },
+          {
+            "idx": 87,
+            "name": "Damián Suárez",
+            "group": "FB"
+          }
+        ],
+        "statistics_that_differ_most": [
+          {
+            "stat": "dribbles",
+            "player": 1.2492467934922957,
+            "image_twins_mean": 3.2786848067598635,
+            "stats_twins_mean": 1.2318586295612863,
+            "player_z": -0.4174279431119062,
+            "image_twins_z": 0.9341666154587565,
+            "share_of_extra_distance": 0.16408099631552944
+          },
+          {
+            "stat": "interceptions",
+            "player": 2.701859344064733,
+            "image_twins_mean": 1.630942096311794,
+            "stats_twins_mean": 2.33901829276706,
+            "player_z": 1.5575641905064987,
+            "image_twins_z": 0.08919143877249051,
+            "share_of_extra_distance": 0.12315764048321938
+          },
+          {
+            "stat": "crosses",
+            "player": 0.8425152793320134,
+            "image_twins_mean": 2.3120690474613506,
+            "stats_twins_mean": 1.0470920401082398,
+            "player_z": -0.33921568736072133,
+            "image_twins_z": 0.9281810066883519,
+            "share_of_extra_distance": 0.11057316493136132
+          }
+        ],
+        "regions": {
+          "image_twins": {
+            "zone": "left middle",
+            "player_share": 0.3363006923837784,
+            "twins_mean_share": 0.24902548951274572,
+            "total_zone_difference": 0.163725920200657
+          },
+          "stats_twins": {
+            "zone": "left middle",
+            "player_share": 0.3363006923837784,
+            "twins_mean_share": 0.21174256101010935,
+            "total_zone_difference": 0.2355623403940817
+          }
+        }
+      },
+      {
+        "idx": 233,
+        "name": "Asier Illarramendi",
+        "team": "Real Sociedad",
+        "position": "Right Defensive Midfield",
+        "overlap_at_10": 0.0,
+        "image_twins": [
+          {
+            "idx": 288,
+            "name": "Dani Parejo",
+            "group": "CM"
+          },
+          {
+            "idx": 148,
+            "name": "Víctor Camarasa",
+            "group": "CM"
+          },
+          {
+            "idx": 165,
+            "name": "Recio",
+            "group": "DM"
+          },
+          {
+            "idx": 102,
+            "name": "Abdoulaye Doucouré",
+            "group": "DM"
+          },
+          {
+            "idx": 109,
+            "name": "Javi Márquez",
+            "group": "CM"
+          }
+        ],
+        "stats_twins": [
+          {
+            "idx": 114,
+            "name": "Rubén Pérez",
+            "group": "DM"
+          },
+          {
+            "idx": 179,
+            "name": "Pedro Mosquera",
+            "group": "DM"
+          },
+          {
+            "idx": 41,
+            "name": "Augusto Fernández",
+            "group": "DM"
+          },
+          {
+            "idx": 11,
+            "name": "Mikel San José",
+            "group": "DM"
+          },
+          {
+            "idx": 292,
+            "name": "Javi Fuego",
+            "group": "DM"
+          }
+        ],
+        "statistics_that_differ_most": [
+          {
+            "stat": "interceptions",
+            "player": 3.1247717658162775,
+            "image_twins_mean": 1.3414614130203626,
+            "stats_twins_mean": 2.252319751295984,
+            "player_z": 2.137434463184255,
+            "image_twins_z": -0.30772582854240005,
+            "share_of_extra_distance": 0.3267406863578291
+          },
+          {
+            "stat": "blocks",
+            "player": 2.366332016831744,
+            "image_twins_mean": 1.5496258309478108,
+            "stats_twins_mean": 2.1735111417086386,
+            "player_z": 1.0811226246246992,
+            "image_twins_z": -0.3840384127195723,
+            "share_of_extra_distance": 0.17099134331515006
+          },
+          {
+            "stat": "progressive_passes",
+            "player": 15.290145339528193,
+            "image_twins_mean": 10.670169595706842,
+            "stats_twins_mean": 12.65268069971157,
+            "player_z": 1.3136384589849448,
+            "image_twins_z": 0.3065705634365094,
+            "share_of_extra_distance": 0.07899979842610899
+          }
+        ],
+        "regions": {
+          "image_twins": {
+            "zone": "centre attacking",
+            "player_share": 0.041491395793499045,
+            "twins_mean_share": 0.07733487967827615,
+            "total_zone_difference": 0.07904006095426684
+          },
+          "stats_twins": {
+            "zone": "left middle",
+            "player_share": 0.22543021032504781,
+            "twins_mean_share": 0.1750006047473422,
+            "total_zone_difference": 0.11146156792843401
+          }
+        }
+      }
+    ]
+  },
+  "exp7": {
+    "image": [
+      {
+        "idx": 279,
+        "name": "Ognjen Vranješ",
+        "team": "Sporting Gijón",
+        "position": "Right Back",
+        "minutes": 950.38,
+        "share_of_minutes_in_listed_position": 0.9018115497255494,
+        "touches": 958,
+        "non_penalty_shots": 0,
+        "mean_distance_10_nearest": 0.1855778130269841,
+        "times_the_median": 4.3382125315848805,
+        "mean_distance_all": 0.48177119524781153,
+        "extreme_statistics": [
+          {
+            "stat": "clearances",
+            "value": 5.113726040369675,
+            "z": 1.7739680918299967,
+            "median": 1.469625753648824
+          },
+          {
+            "stat": "carries",
+            "value": 18.182137032425512,
+            "z": -1.4433693097447258,
+            "median": 31.86315451986611
+          },
+          {
+            "stat": "touches",
+            "value": 90.72128790137313,
+            "z": -1.436887017167294,
+            "median": 130.60209517689196
+          }
+        ],
+        "most_unusual_zone": {
+          "zone": "right attacking",
+          "player_share": 0.17640918580375783,
+          "same_position_mean_share": 0.23541829878940412
+        }
+      },
+      {
+        "idx": 286,
+        "name": "Antonio Barragán",
+        "team": "Valencia",
+        "position": "Right Back",
+        "minutes": 1738.2,
+        "share_of_minutes_in_listed_position": 0.9486154259195336,
+        "touches": 2600,
+        "non_penalty_shots": 0,
+        "mean_distance_10_nearest": 0.1774032321312116,
+        "times_the_median": 4.1471171161144,
+        "mean_distance_all": 0.5287411464236931,
+        "extreme_statistics": [
+          {
+            "stat": "np_shots",
+            "value": 0.0,
+            "z": -1.2106007416584277,
+            "median": 0.83210376137132
+          },
+          {
+            "stat": "progressive_passes",
+            "value": 13.876423886779428,
+            "z": 1.0054737483335052,
+            "median": 9.583914738844177
+          },
+          {
+            "stat": "interceptions",
+            "value": 2.2782188470831897,
+            "z": 0.9766956279691051,
+            "median": 1.6175894595051012
+          }
+        ],
+        "most_unusual_zone": {
+          "zone": "right middle",
+          "player_share": 0.4757692307692308,
+          "same_position_mean_share": 0.425182770865079
+        }
+      },
+      {
+        "idx": 210,
+        "name": "Martín Montoya",
+        "team": "Real Betis",
+        "position": "Left Back",
+        "minutes": 1217.53,
+        "share_of_minutes_in_listed_position": 0.5405738378141598,
+        "touches": 1884,
+        "non_penalty_shots": 1,
+        "mean_distance_10_nearest": 0.16137979007246817,
+        "times_the_median": 3.772540565154306,
+        "mean_distance_all": 0.3250410107414572,
+        "extreme_statistics": [
+          {
+            "stat": "interceptions",
+            "value": 2.513278212779938,
+            "z": 1.2989938899059714,
+            "median": 1.6175894595051012
+          },
+          {
+            "stat": "np_shots",
+            "value": 0.07391994743470405,
+            "z": -1.1323745989499099,
+            "median": 0.83210376137132
+          },
+          {
+            "stat": "passes",
+            "value": 54.700761101680996,
+            "z": 0.9730122420214968,
+            "median": 42.147941073324404
+          }
+        ],
+        "most_unusual_zone": {
+          "zone": "right middle",
+          "player_share": 0.2776008492569002,
+          "same_position_mean_share": 0.03900628311098393
+        }
+      },
+      {
+        "idx": 161,
+        "name": "Miguel Torres",
+        "team": "Málaga",
+        "position": "Left Back",
+        "minutes": 2057.1,
+        "share_of_minutes_in_listed_position": 0.7733864825887575,
+        "touches": 2160,
+        "non_penalty_shots": 1,
+        "mean_distance_10_nearest": 0.1335230847568009,
+        "times_the_median": 3.1213403698404254,
+        "mean_distance_all": 0.36337331577145054,
+        "extreme_statistics": [
+          {
+            "stat": "blocks",
+            "value": 2.931311068980604,
+            "z": 2.0946882231615622,
+            "median": 1.7554485915844429
+          },
+          {
+            "stat": "recoveries",
+            "value": 2.1000437509114773,
+            "z": -1.7598141909679066,
+            "median": 4.262659787824095
+          },
+          {
+            "stat": "progressive_carries",
+            "value": 1.0062709639784162,
+            "z": -1.402563527284559,
+            "median": 3.3197016460729794
+          }
+        ],
+        "most_unusual_zone": {
+          "zone": "left attacking",
+          "player_share": 0.14629629629629629,
+          "same_position_mean_share": 0.20927988871765088
+        }
+      }
+    ],
+    "image_shared_with_mean_distance_to_all_top4": 2,
+    "touches": [
+      {
+        "idx": 36,
+        "name": "Lionel Messi",
+        "team": "Barcelona",
+        "position": "Right Wing",
+        "minutes": 2829.82,
+        "share_of_minutes_in_listed_position": 0.9220090818604268,
+        "touches": 6994,
+        "non_penalty_shots": 151,
+        "mean_distance_10_nearest": 0.06002048979630757,
+        "times_the_median": 3.2074997428334147,
+        "mean_distance_all": 0.30512499943805294,
+        "extreme_statistics": [
+          {
+            "stat": "np_shots",
+            "value": 4.802431252908021,
+            "z": 3.8715954120885043,
+            "median": 0.83210376137132
+          },
+          {
+            "stat": "dribbles",
+            "value": 7.6648074963631325,
+            "z": 3.8553002109343315,
+            "median": 1.5722559899544701
+          },
+          {
+            "stat": "carries",
+            "value": 66.24810794574442,
+            "z": 3.160500847816293,
+            "median": 31.86315451986611
+          }
+        ],
+        "most_unusual_zone": {
+          "zone": "centre attacking",
+          "player_share": 0.2760937946811553,
+          "same_position_mean_share": 0.11111361188103708
+        }
+      },
+      {
+        "idx": 210,
+        "name": "Martín Montoya",
+        "team": "Real Betis",
+        "position": "Left Back",
+        "minutes": 1217.53,
+        "share_of_minutes_in_listed_position": 0.5405738378141598,
+        "touches": 1884,
+        "non_penalty_shots": 1,
+        "mean_distance_10_nearest": 0.055954038559565676,
+        "times_the_median": 2.990188265696874,
+        "mean_distance_all": 0.2300234619673626,
+        "extreme_statistics": [
+          {
+            "stat": "interceptions",
+            "value": 2.513278212779938,
+            "z": 1.2989938899059714,
+            "median": 1.6175894595051012
+          },
+          {
+            "stat": "np_shots",
+            "value": 0.07391994743470405,
+            "z": -1.1323745989499099,
+            "median": 0.83210376137132
+          },
+          {
+            "stat": "passes",
+            "value": 54.700761101680996,
+            "z": 0.9730122420214968,
+            "median": 42.147941073324404
+          }
+        ],
+        "most_unusual_zone": {
+          "zone": "right middle",
+          "player_share": 0.2776008492569002,
+          "same_position_mean_share": 0.03900628311098393
+        }
+      },
+      {
+        "idx": 86,
+        "name": "Carlos Vigaray",
+        "team": "Getafe",
+        "position": "Left Back",
+        "minutes": 1241.8,
+        "share_of_minutes_in_listed_position": 0.4201964889676276,
+        "touches": 1410,
+        "non_penalty_shots": 4,
+        "mean_distance_10_nearest": 0.05391327396672087,
+        "times_the_median": 2.8811296437338134,
+        "mean_distance_all": 0.1993558899907741,
+        "extreme_statistics": [
+          {
+            "stat": "touches",
+            "value": 102.19036881945563,
+            "z": -1.0586848128505655,
+            "median": 130.60209517689196
+          },
+          {
+            "stat": "carries",
+            "value": 23.626993074569175,
+            "z": -0.9218483715773265,
+            "median": 31.86315451986611
+          },
+          {
+            "stat": "np_shots",
+            "value": 0.2899017555161862,
+            "z": -0.9038108035501635,
+            "median": 0.83210376137132
+          }
+        ],
+        "most_unusual_zone": {
+          "zone": "left middle",
+          "player_share": 0.23687943262411348,
+          "same_position_mean_share": 0.42435679876351334
+        }
+      },
+      {
+        "idx": 297,
+        "name": "Rúben Vezo",
+        "team": "Valencia",
+        "position": "Left Center Back",
+        "minutes": 1147.75,
+        "share_of_minutes_in_listed_position": 0.6530458142743047,
+        "touches": 1384,
+        "non_penalty_shots": 3,
+        "mean_distance_10_nearest": 0.05131928527564529,
+        "times_the_median": 2.7425066820123387,
+        "mean_distance_all": 0.2298016414444447,
+        "extreme_statistics": [
+          {
+            "stat": "interceptions",
+            "value": 2.901328686560662,
+            "z": 1.831063705003899,
+            "median": 1.6175894595051012
+          },
+          {
+            "stat": "clearances",
+            "value": 4.391200174253975,
+            "z": 1.3587887496981281,
+            "median": 1.469625753648824
+          },
+          {
+            "stat": "blocks",
+            "value": 2.509257242430843,
+            "z": 1.3375287538066325,
+            "median": 1.7554485915844429
+          }
+        ],
+        "most_unusual_zone": {
+          "zone": "right middle",
+          "player_share": 0.1856936416184971,
+          "same_position_mean_share": 0.04330981886414564
+        }
+      }
+    ],
+    "touches_shared_with_mean_distance_to_all_top4": 0,
+    "stats": [
+      {
+        "idx": 36,
+        "name": "Lionel Messi",
+        "team": "Barcelona",
+        "position": "Right Wing",
+        "minutes": 2829.82,
+        "share_of_minutes_in_listed_position": 0.9220090818604268,
+        "touches": 6994,
+        "non_penalty_shots": 151,
+        "mean_distance_10_nearest": 6.258952174468073,
+        "times_the_median": 2.5553648208638333,
+        "mean_distance_all": 10.366170679752614,
+        "extreme_statistics": [
+          {
+            "stat": "np_shots",
+            "value": 4.802431252908021,
+            "z": 3.8715954120885043,
+            "median": 0.83210376137132
+          },
+          {
+            "stat": "dribbles",
+            "value": 7.6648074963631325,
+            "z": 3.8553002109343315,
+            "median": 1.5722559899544701
+          },
+          {
+            "stat": "carries",
+            "value": 66.24810794574442,
+            "z": 3.160500847816293,
+            "median": 31.86315451986611
+          }
+        ],
+        "most_unusual_zone": {
+          "zone": "centre attacking",
+          "player_share": 0.2760937946811553,
+          "same_position_mean_share": 0.11111361188103708
+        }
+      },
+      {
+        "idx": 38,
+        "name": "Neymar",
+        "team": "Barcelona",
+        "position": "Left Wing",
+        "minutes": 3163.1,
+        "share_of_minutes_in_listed_position": 0.9789288988650374,
+        "touches": 7492,
+        "non_penalty_shots": 116,
+        "mean_distance_10_nearest": 4.9114302100126634,
+        "times_the_median": 2.0052072022520053,
+        "mean_distance_all": 9.275513945115229,
+        "extreme_statistics": [
+          {
+            "stat": "dribbles",
+            "value": 7.767696247352282,
+            "z": 3.923823553389695,
+            "median": 1.5722559899544701
+          },
+          {
+            "stat": "key_passes",
+            "value": 2.6745913818722142,
+            "z": 2.97246226396686,
+            "median": 0.7343301569790485
+          },
+          {
+            "stat": "progressive_carries",
+            "value": 9.161898137902691,
+            "z": 2.8242338606545303,
+            "median": 3.3197016460729794
+          }
+        ],
+        "most_unusual_zone": {
+          "zone": "left attacking",
+          "player_share": 0.3830752802989856,
+          "same_position_mean_share": 0.27399768492511783
+        }
+      },
+      {
+        "idx": 215,
+        "name": "Cristiano Ronaldo",
+        "team": "Real Madrid",
+        "position": "Left Wing",
+        "minutes": 3302.2,
+        "share_of_minutes_in_listed_position": 0.7853855005753739,
+        "touches": 4755,
+        "non_penalty_shots": 219,
+        "mean_distance_10_nearest": 4.903770605262364,
+        "times_the_median": 2.0020799879875346,
+        "mean_distance_all": 9.292487309246159,
+        "extreme_statistics": [
+          {
+            "stat": "np_shots",
+            "value": 5.968748107322391,
+            "z": 5.105855877132262,
+            "median": 0.83210376137132
+          },
+          {
+            "stat": "np_xg",
+            "value": 0.6790997938531887,
+            "z": 4.215930078538515,
+            "median": 0.058027343257269284
+          },
+          {
+            "stat": "blocks",
+            "value": 0.545091151353643,
+            "z": -2.186161500117924,
+            "median": 1.7554485915844429
+          }
+        ],
+        "most_unusual_zone": {
+          "zone": "centre attacking",
+          "player_share": 0.2801261829652997,
+          "same_position_mean_share": 0.10345667571184033
+        }
+      },
+      {
+        "idx": 33,
+        "name": "Javier Mascherano",
+        "team": "Barcelona",
+        "position": "Left Center Back",
+        "minutes": 2790.68,
+        "share_of_minutes_in_listed_position": 0.6743211041501185,
+        "touches": 6015,
+        "non_penalty_shots": 3,
+        "mean_distance_10_nearest": 4.673742399418913,
+        "times_the_median": 1.9081655485360565,
+        "mean_distance_all": 8.278331863897268,
+        "extreme_statistics": [
+          {
+            "stat": "progressive_passes",
+            "value": 27.25139004186549,
+            "z": 3.9209650335091615,
+            "median": 9.583914738844177
+          },
+          {
+            "stat": "long_passes",
+            "value": 18.995347614980798,
+            "z": 2.953424055976626,
+            "median": 7.798749851754618
+          },
+          {
+            "stat": "pass_completion",
+            "value": 0.9156797726196115,
+            "z": 2.2890315849703575,
+            "median": 0.7583132295475392
+          }
+        ],
+        "most_unusual_zone": {
+          "zone": "centre middle",
+          "player_share": 0.3605985037406484,
+          "same_position_mean_share": 0.19225036932514744
+        }
+      }
+    ],
+    "stats_shared_with_mean_distance_to_all_top4": 3,
+    "median_non_penalty_shots": 17.0
+  }
+}

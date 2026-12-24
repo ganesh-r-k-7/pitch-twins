@@ -1,0 +1,26 @@
+{
+  "players": 320,
+  "matches": 380,
+  "appearances": 10550,
+  "events": 1231232,
+  "min_minutes": 900.0,
+  "grid": [
+    24,
+    16
+  ],
+  "sigma": 1.0,
+  "adjacency": {
+    "original": 0.7381940893355036,
+    "random": 0.745458405795348,
+    "similarity": 0.8181609253653809,
+    "map": 0.9369352966820894
+  },
+  "random_seeds": 100,
+  "map": {
+    "used": "tsne",
+    "trustworthiness": {
+      "umap": 0.9712972085385878,
+      "tsne": 0.9779556650246305
+    }
+  }
+}

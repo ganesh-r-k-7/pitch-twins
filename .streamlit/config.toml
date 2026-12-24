@@ -1,0 +1,18 @@
+# Colours match pitchtwins.config.THEME so the page and the grid images look like one thing.
+[theme]
+base = "dark"
+backgroundColor = "#0e1217"
+secondaryBackgroundColor = "#171e26"
+textColor = "#eef2f6"
+primaryColor = "#56B4E9"
+borderColor = "#5c6b7a"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "127.0.0.1"
+showEmailPrompt = false
+
+[client]
+toolbarMode = "minimal"

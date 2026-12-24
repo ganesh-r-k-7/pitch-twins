@@ -1,0 +1,62 @@
+[
+  {
+    "figure": "fig1_methods.png",
+    "title": "Image, statistics and hybrid",
+    "caption": "The player's own other half is in the top 10 for 86.2% of players with the touches image, 80.9% with statistics and 67.2% with the three-channel image (touches minus three channels: 19.1 points, 95% bootstrap interval 13.8 to 24.4)."
+  },
+  {
+    "figure": "fig_weight_sweep.png",
+    "title": "Hybrid weight",
+    "caption": "With the weight chosen on one random half of the players and scored on the other (200 splits), touches plus statistics rank the own other half first for 64.6%, against 52.6% for touches and 38.5% for statistics alone."
+  },
+  {
+    "figure": "fig2_channels.png",
+    "title": "Channel ablation",
+    "caption": "Own-half top-10 retrieval is 86.2% for touches, 82.2% for passes, 30.3% for shots, and 67.2% for all three together."
+  },
+  {
+    "figure": "fig2b_shot_test.png",
+    "title": "Why shot maps are weak",
+    "caption": "The median player has 17 non-penalty shots; touches cut to each player's shot count score 22.3% in the top 10 against 30.3% for shot origins and 86.2% for all touches; on position agreement the equally few touches do better than shots (57.4% against 47.5%). In the three-channel image, a sparse touches channel in place of shots gives 48.4%, against 67.2% with shots and 85.3% with no third channel."
+  },
+  {
+    "figure": "fig3_grid_blur.png",
+    "title": "Grid and blur",
+    "caption": "At the same blur in pitch units, grid size matters little for touches (top 10: 86.2% against 86.9% at 5 units and 84.7% against 85.0% at 10 units); sigma on the axis is in cells."
+  },
+  {
+    "figure": "fig4_mirroring.png",
+    "title": "Left/right mirroring",
+    "caption": "Mirroring 157 right-leaning players changes the same-side share of neighbours from 89.1% to 51.4% and top-10 self-retrieval from 86.2% to 81.2% (touches image)."
+  },
+  {
+    "figure": "fig_mirror_twins.png",
+    "title": "New cross-side twins",
+    "caption": "Pairs from opposite sides that become top-5 twins only after mirroring include Pedro Bigas with Shkodran Mustafi, Marcelo with Dani Alves, Pedro Mosquera with Fernando Tissone."
+  },
+  {
+    "figure": "fig5_within_role.png",
+    "title": "Within-role twins",
+    "caption": "Within the same position group on mirrored maps, removing the group average moves first place from 49.7% to 48.1% and top 10 from 83.4% to 87.5% (chance 1.9% and 18.8%); on maps as played top 10 changes from 87.8% to 86.6%."
+  },
+  {
+    "figure": "fig6_disagreements.png",
+    "title": "Where image and statistics disagree",
+    "caption": "42 of 320 players share none of their 10 nearest neighbours between the three-channel image and statistics; the figure shows three of them and Lionel Messi, who shares 2."
+  },
+  {
+    "figure": "fig_overlap_by_group.png",
+    "title": "Agreement by position",
+    "caption": "Mean neighbour overlap ranges from 13.3% for FB to 27.7% for ST."
+  },
+  {
+    "figure": "fig7_outliers.png",
+    "title": "Outliers",
+    "caption": "Lionel Messi is farthest from their 10 nearest neighbours both on touch maps and in statistics (4.80 non-penalty shots per 90, median 0.83); the next three touch-map outliers, Martín Montoya (54%), Carlos Vigaray (42%), Rúben Vezo (65%), played only that share of their minutes in their listed position; the top two outliers of the three-channel image took 0 and 0 non-penalty shots all season (median 17)."
+  },
+  {
+    "figure": "fig_team_effect.png",
+    "title": "Team style",
+    "caption": "Among players of the same position group, team mates make up 6.3% of statistical neighbours and 3.9% of touch-map neighbours (chance 3.7%)."
+  }
+]
